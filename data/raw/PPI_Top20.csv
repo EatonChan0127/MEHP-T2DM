@@ -1,0 +1,22 @@
+Top 20 in network string_interactions_short.tsv ranked by Degree method
+Rank,Name,Score
+1,AKT1,78.0
+2,ESR1,66.0
+3,SRC,65.0
+4,EGFR,64.0
+5,CTNNB1,62.0
+6,PTGS2,55.0
+7,BCL2,54.0
+7,CASP3,54.0
+9,MMP9,53.0
+10,CXCL8,49.0
+11,MAPK1,47.0
+12,MMP2,44.0
+13,HDAC1,43.0
+14,IL2,41.0
+15,JAK2,37.0
+15,MDM2,37.0
+15,PPARA,37.0
+18,MAPK8,34.0
+18,CCL5,34.0
+18,RXRA,34.0
